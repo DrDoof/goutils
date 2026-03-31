@@ -1,4 +1,4 @@
-module github.com/honeycorp/goutils
+module github.com/DrDoof/goutils
 
 go 1.26.1
 
